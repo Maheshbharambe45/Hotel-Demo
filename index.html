@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vinay's Kitchen offers fresh, authentic, and delicious Chinese cuisine. Enjoy our selection of signature Fried Rice, Hakka Noodles, and spicy Manchuria. Order now!">
+  <meta name="keywords" content="Chinese Food, Vinay's Kitchen, Fried Rice, Noodles, Manchuria, Restaurant, Authentic Chinese, Order Food, Hyderabad Restaurant">
+  <meta name="author" content="Vinay's Kitchen">
+  <title>Vinay's Kitchen | Authentic Chinese Restaurant | Fresh & Delicious</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo" id="logoLink">
+        <i data-lucide="utensils-cross" class="logo-icon"></i>
+        Vinay's <span>Kitchen</span>
+      </a>
+      
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <div class="nav-actions">
+        <a href="#menu" class="btn btn-primary btn-sm btn-order" id="navOrderBtn">
+          <i data-lucide="shopping-bag"></i> Order Now
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HOME / HERO SECTION
+       ========================================== -->
+  <section id="home" class="hero">
+    <div class="hero-background">
+      <img src="assets/images/hero_banner.png" alt="Delicious authentic Chinese food spread">
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i data-lucide="sparkles"></i> 100% Authentic Flavors
+        </div>
+        <h1 class="hero-title">
+          Welcome to
+          <span>Vinay's Kitchen</span>
+        </h1>
+        <p class="hero-description">
+          Savor the ultimate taste of fresh, delicious, and authentic Chinese food crafted with premium ingredients and time-honored recipes.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary" id="heroViewMenuBtn">
+            <i data-lucide="menu-square"></i> View Menu
+          </a>
+          <a href="#" class="btn btn-secondary btn-order-cta" id="heroOrderBtn">
+            <i data-lucide="phone-call"></i> Order Now
+          </a>
+          <a href="#contact" class="btn btn-outline" id="heroContactBtn">
+            Contact Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ABOUT US SECTION
+       ========================================== -->
+  <section id="about" class="about section-padding">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <span class="section-subtitle">Our Story</span>
+          <h2 class="section-title" style="text-align: left;">About Vinay's Kitchen</h2>
+          <p class="about-text">
+            Established in 2026, Vinay's Kitchen brings the vibrant street food and rich culinary traditions of China straight to your table. We believe that great food starts with premium, fresh ingredients, prepared with precision and served with warmth. Every dish is a perfect balance of texture, spice, and aroma.
+          </p>
+          
+          <div class="about-features">
+            <!-- Feature 1 -->
+            <div class="feature-card">
+              <div class="feature-icon-wrapper">
+                <i data-lucide="leaf"></i>
+              </div>
+              <h4>Fresh Ingredients</h4>
+              <p>Hand-picked, fresh vegetables and premium meats everyday.</p>
+            </div>
+            <!-- Feature 2 -->
+            <div class="feature-card">
+              <div class="feature-icon-wrapper">
+                <i data-lucide="flame"></i>
+              </div>
+              <h4>Authentic Chinese</h4>
+              <p>Prepared in traditional woks for that signature wok-hei flavor.</p>
+            </div>
+            <!-- Feature 3 -->
+            <div class="feature-card">
+              <div class="feature-icon-wrapper">
+                <i data-lucide="shield-check"></i>
+              </div>
+              <h4>Hygienic Cooking</h4>
+              <p>Strict quality control and safety checks in our kitchen.</p>
+            </div>
+            <!-- Feature 4 -->
+            <div class="feature-card">
+              <div class="feature-icon-wrapper">
+                <i data-lucide="zap"></i>
+              </div>
+              <h4>Fast Service</h4>
+              <p>Hot, piping delicious food delivered straight to your door.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-image-wrapper">
+          <img src="assets/images/hero_banner.png" alt="Chef preparing Chinese food with flames in wok">
+          <div class="about-overlay-info">
+            <div class="overlay-stat">5★</div>
+            <div class="overlay-label">Top Rated Chinese<br>Kitchen in Town</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       MENU SECTION
+       ========================================== -->
+  <section id="menu" class="menu section-padding">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Savor the Taste</span>
+        <h2 class="section-title">Our Signature Menu</h2>
+        <p>Choose from our meticulously crafted menu of Fried Rice, Noodles, and Manchurian delicacies.</p>
+      </div>
+      
+      <!-- Category Tabs -->
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-filter="all" id="tabAll">🍽️ All Items</button>
+        <button class="tab-btn" data-filter="fried-rice" id="tabRice">🍚 Fried Rice</button>
+        <button class="tab-btn" data-filter="noodles" id="tabNoodles">🍜 Noodles</button>
+        <button class="tab-btn" data-filter="manchurian" id="tabManchurian">🥗 Manchuria</button>
+        <button class="tab-btn" data-filter="veg" id="tabVeg">🟢 Pure Veg</button>
+        <button class="tab-btn" data-filter="nonveg" id="tabNonVeg">🔴 Non-Veg</button>
+      </div>
+      
+      <!-- Menu Grid -->
+      <div class="menu-grid" id="menuGrid">
+        
+        <!-- ================= FRIED RICE ================= -->
+        <!-- Card 1 -->
+        <div class="menu-item" data-category="fried-rice" data-diet="veg">
+          <div class="menu-img-wrapper">
+            <img src="assets/images/fried_rice.png" alt="Veg Fried Rice">
+            <div class="menu-badges">
+              <span class="badge-diet veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Fried Rice</h3>
+              <span class="menu-item-price">₹179</span>
+            </div>
+            <p class="menu-item-desc">A healthy and flavorful stir-fried rice loaded with fresh seasonal garden vegetables, light soy sauce, and aromatic garlic.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-category">Fried Rice</span>
+              <button class="menu-order-btn" data-item-name="Veg Fried Rice"><i data-lucide="shopping-cart"></i> Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="menu-item" data-category="fried-rice" data-diet="egg">
+          <div class="menu-img-wrapper">
+            <img src="assets/images/fried_rice.png" alt="Egg Fried Rice">
+            <div class="menu-badges">
+              <span class="badge-diet egg">Contains Egg</span>
+            </div>
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Egg Fried Rice</h3>
+              <span class="menu-item-price">₹199</span>
+            </div>
+            <p class="menu-item-desc">Fluffy basmati rice tossed in the wok with fresh scrambled eggs, finely chopped spring onions, and premium dark soy sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-category">Fried Rice</span>
+              <button class="menu-order-btn" data-item-name="Egg Fried Rice"><i data-lucide="shopping-cart"></i> Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="menu-item" data-category="fried-rice" data-diet="nonveg">
+          <div class="menu-img-wrapper">
+            <img src="assets/images/fried_rice.png" alt="Chicken Fried Rice">
+            <div class="menu-badges">
+              <span class="badge-diet nonveg">Non-Veg</span>
+            </div>
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken Fried Rice</h3>
+              <span class="menu-item-price">₹229</span>
+            </div>
+            <p class="menu-item-desc">Tender juicy chicken cubes, fluffy scrambled eggs, and fresh veggies stir-fried with premium rice in authentic spices.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-category">Fried Rice</span>
+              <button class="menu-order-btn" data-item-name="Chicken Fried Rice"><i data-lucide="shopping-cart"></i> Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="menu-item" data-category="fried-rice" data-diet="nonveg">
+          <div class="menu-img-wrapper">
+            <img src="assets/images/fried_rice.png" alt="Mixed Fried Rice">
+            <div class="menu-badges">
+              <span class="badge-diet nonveg">Non-Veg</span>
+            </div>
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Mixed Fried Rice</h3>
+              <span class="menu-item-price">₹259</span>
+            </div>
+            <p class="menu-item-desc">The ultimate wok-fried rice combining tender chicken, fresh prawns, scrambled egg, and crisp vegetables in light spices.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-category">Fried Rice</span>
+              <button class="menu-order-btn" data-item-name="Mixed Fried Rice"><i data-lucide="shopping-cart"></i> Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= NOODLES ================= -->
+        <!-- Card 5 -->
+        <div class="menu-item" data-category="noodles" data-diet="veg">
+          <div class="menu-img-wrapper">
+            <img src="assets/images/noodles.png" alt="Veg Hakka Noodles">
+            <div class="menu-badges">
+              <span class="badge-diet veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Hakka Noodles</h3>
+              <span class="menu-item-price">₹179</span>
+            </div>
+            <p class="menu-item-desc">Classic street-style noodles boiled to perfection and stir-fried with crisp carrots, bell peppers, cabbage, and light seasoning.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-category">Noodles</span>
+              <button class="menu-order-btn" data-item-name="Veg Hakka Noodles"><i data-lucide="shopping-cart"></i> Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="menu-item" data-category="noodles" data-diet="egg">
+          <div class="menu-img-wrapper">
+            <img src="assets/images/noodles.png" alt="Egg Noodles">
+            <div class="menu-badges">
+              <span class="badge-diet egg">Contains Egg</span>
+            </div>
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Egg Noodles</h3>
+              <span class="menu-item-price">₹199</span>
+            </div>
+            <p class="menu-item-desc">Stir-fried noodles tossed with fresh scrambled eggs, soy sauce, and mild pepper, garnished with chopped spring onions.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-category">Noodles</span>
+              <button class="menu-order-btn" data-item-name="Egg Noodles"><i data-lucide="shopping-cart"></i> Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="menu-item" data-category="noodles" data-diet="nonveg">
+          <div class="menu-img-wrapper">
+            <img src="assets/images/noodles.png" alt="Chicken Noodles">
+            <div class="menu-badges">
+              <span class="badge-diet nonveg">Non-Veg</span>
+            </div>
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken Noodles</h3>
+              <span class="menu-item-price">₹229</span>
+            </div>
+            <p class="menu-item-desc">Tossed noodles cooked on high flame with stir-fried chicken slices, eggs, mixed vegetables, and dark soy sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-category">Noodles</span>
+              <button class="menu-order-btn" data-item-name="Chicken Noodles"><i data-lucide="shopping-cart"></i> Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="menu-item" data-category="noodles" data-diet="veg">
+          <div class="menu-img-wrapper">
+            <img src="assets/images/noodles.png" alt="Schezwan Noodles">
+            <div class="menu-badges">
+              <span class="badge-diet veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Schezwan Noodles</h3>
+              <span class="menu-item-price">₹189</span>
+            </div>
+            <p class="menu-item-desc">Spicy and fiery noodles stir-fried in our chef's signature red-hot Schezwan pepper sauce with fresh vegetables.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-category">Noodles</span>
+              <button class="menu-order-btn" data-item-name="Schezwan Noodles"><i data-lucide="shopping-cart"></i> Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= MANCHURIA VEG ================= -->
+        <!-- Card 9 -->
+        <div class="menu-item" data-category="manchurian" data-diet="veg">
+          <div class="menu-img-wrapper">
+            <img src="assets/images/fried_rice.png" alt="Veg Manchurian Dry" style="filter: hue-rotate(90deg) brightness(0.95);">
+            <div class="menu-badges">
+              <span class="badge-diet veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Manchurian Dry</h3>
+              <span class="menu-item-price">₹189</span>
+            </div>
+            <p class="menu-item-desc">Crisp, golden-fried vegetable dumplings tossed in a thick ginger-garlic paste and sweet & sour dark soy sauce.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-category">Manchuria</span>
+              <button class="menu-order-btn" data-item-name="Veg Manchurian Dry"><i data-lucide="shopping-cart"></i> Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 10 -->
+        <div class="menu-item" data-category="manchurian" data-diet="veg">
+          <div class="menu-img-wrapper">
+            <img src="assets/images/fried_rice.png" alt="Veg Manchurian Gravy" style="filter: hue-rotate(90deg) brightness(0.95);">
+            <div class="menu-badges">
+              <span class="badge-diet veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Veg Manchurian Gravy</h3>
+              <span class="menu-item-price">₹199</span>
+            </div>
+            <p class="menu-item-desc">Savory vegetable dumplings simmered in a warm, tangy, rich garlic and coriander-flavored Chinese gravy.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-category">Manchuria</span>
+              <button class="menu-order-btn" data-item-name="Veg Manchurian Gravy"><i data-lucide="shopping-cart"></i> Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 11 -->
+        <div class="menu-item" data-category="manchurian" data-diet="veg">
+          <div class="menu-img-wrapper">
+            <img src="assets/images/noodles.png" alt="Gobi Manchurian Dry" style="filter: hue-rotate(45deg);">
+            <div class="menu-badges">
+              <span class="badge-diet veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Gobi Manchurian Dry</h3>
+              <span class="menu-item-price">₹179</span>
+            </div>
+            <p class="menu-item-desc">Crisp-fried fresh cauliflower florets stir-fried in woks with green chilis, garlic cloves, spring onions, and soy glaze.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-category">Manchuria</span>
+              <button class="menu-order-btn" data-item-name="Gobi Manchurian Dry"><i data-lucide="shopping-cart"></i> Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 12 -->
+        <div class="menu-item" data-category="manchurian" data-diet="veg">
+          <div class="menu-img-wrapper">
+            <img src="assets/images/noodles.png" alt="Gobi Manchurian Gravy" style="filter: hue-rotate(45deg);">
+            <div class="menu-badges">
+              <span class="badge-diet veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Gobi Manchurian Gravy</h3>
+              <span class="menu-item-price">₹189</span>
+            </div>
+            <p class="menu-item-desc">Crisp cauliflower dumplings simmered in a warm, glossy, soy-based hot and spicy gravy. Best with fried rice!</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-category">Manchuria</span>
+              <button class="menu-order-btn" data-item-name="Gobi Manchurian Gravy"><i data-lucide="shopping-cart"></i> Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 13 -->
+        <div class="menu-item" data-category="manchurian" data-diet="veg">
+          <div class="menu-img-wrapper">
+            <img src="assets/images/fried_rice.png" alt="Paneer Manchurian" style="filter: saturate(1.5) brightness(0.9);">
+            <div class="menu-badges">
+              <span class="badge-diet veg">Veg</span>
+            </div>
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Paneer Manchurian</h3>
+              <span class="menu-item-price">₹219</span>
+            </div>
+            <p class="menu-item-desc">Soft batter-fried cottage cheese (paneer) cubes sautéed in a hot chili-soy sauce with onions and bell peppers.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-category">Manchuria</span>
+              <button class="menu-order-btn" data-item-name="Paneer Manchurian"><i data-lucide="shopping-cart"></i> Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================= MANCHURIA NON-VEG ================= -->
+        <!-- Card 14 -->
+        <div class="menu-item" data-category="manchurian" data-diet="nonveg">
+          <div class="menu-img-wrapper">
+            <img src="assets/images/fried_rice.png" alt="Chicken Manchurian Dry" style="filter: hue-rotate(320deg) brightness(0.85);">
+            <div class="menu-badges">
+              <span class="badge-diet nonveg">Non-Veg</span>
+            </div>
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken Manchurian Dry</h3>
+              <span class="menu-item-price">₹239</span>
+            </div>
+            <p class="menu-item-desc">Crispy batter-fried chicken chunks tossed in woks with spicy green chilis, garlic, soy glaze, and spring onions.</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-category">Manchuria</span>
+              <button class="menu-order-btn" data-item-name="Chicken Manchurian Dry"><i data-lucide="shopping-cart"></i> Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 15 -->
+        <div class="menu-item" data-category="manchurian" data-diet="nonveg">
+          <div class="menu-img-wrapper">
+            <img src="assets/images/fried_rice.png" alt="Chicken Manchurian Gravy" style="filter: hue-rotate(320deg) brightness(0.85);">
+            <div class="menu-badges">
+              <span class="badge-diet nonveg">Non-Veg</span>
+            </div>
+          </div>
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h3 class="menu-item-title">Chicken Manchurian Gravy</h3>
+              <span class="menu-item-price">₹249</span>
+            </div>
+            <p class="menu-item-desc">Crispy fried chicken pieces simmered in a warm, glossy, and spicy red Manchurian gravy. Perfect side dish!</p>
+            <div class="menu-item-footer">
+              <span class="menu-item-category">Manchuria</span>
+              <button class="menu-order-btn" data-item-name="Chicken Manchurian Gravy"><i data-lucide="shopping-cart"></i> Order Now</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       GALLERY SECTION
+       ========================================== -->
+  <section id="gallery" class="gallery section-padding">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Visual Feast</span>
+        <h2 class="section-title">Our Gallery</h2>
+        <p>Take a look at some of our fresh and deliciously cooked dishes prepared with love.</p>
+      </div>
+      
+      <div class="gallery-grid">
+        <!-- Photo 1 -->
+        <div class="gallery-item">
+          <img src="assets/images/fried_rice.png" alt="Signature Fried Rice">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Rice Dishes</span>
+            <h4 class="gallery-title">Veg Fried Rice</h4>
+          </div>
+        </div>
+        <!-- Photo 2 -->
+        <div class="gallery-item">
+          <img src="assets/images/noodles.png" alt="Authentic Hakka Noodles">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Noodle Dishes</span>
+            <h4 class="gallery-title">Veg Hakka Noodles</h4>
+          </div>
+        </div>
+        <!-- Photo 3 -->
+        <div class="gallery-item">
+          <img src="assets/images/hero_banner.png" alt="Chinese Feast Table">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Dim Sums & Feasts</span>
+            <h4 class="gallery-title">Grand Dumpling Platter</h4>
+          </div>
+        </div>
+        <!-- Photo 4 -->
+        <div class="gallery-item">
+          <img src="assets/images/fried_rice.png" alt="Egg Fried Rice" style="filter: saturate(1.3) brightness(0.9);">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Egg Specialties</span>
+            <h4 class="gallery-title">Classic Egg Fried Rice</h4>
+          </div>
+        </div>
+        <!-- Photo 5 -->
+        <div class="gallery-item">
+          <img src="assets/images/noodles.png" alt="Sizzling Hot Noodles" style="filter: hue-rotate(30deg) saturate(1.2);">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Spicy Delicacies</span>
+            <h4 class="gallery-title">Fiery Schezwan Noodles</h4>
+          </div>
+        </div>
+        <!-- Photo 6 -->
+        <div class="gallery-item">
+          <img src="assets/images/hero_banner.png" alt="Wok Cooking Flames" style="filter: contrast(1.2) brightness(0.85);">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Wok Masterwork</span>
+            <h4 class="gallery-title">Traditional Wok-Hei Cooking</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT SECTION
+       ========================================== -->
+  <section id="contact" class="contact section-padding">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-subtitle">Get In Touch</span>
+        <h2 class="section-title">Contact Vinay's Kitchen</h2>
+        <p>Drop by, give us a call, or write to us. We would love to hear from you!</p>
+      </div>
+      
+      <div class="contact-grid">
+        <!-- Info Column -->
+        <div class="contact-info-wrapper fade-in-up-scroll">
+          <h3 class="form-title">Store Details</h3>
+          
+          <div class="contact-info-panel">
+            <!-- Address -->
+            <div class="info-item">
+              <div class="info-icon"><i data-lucide="map-pin"></i></div>
+              <div class="info-details">
+                <h4>Restaurant Address</h4>
+                <p>123 Food Street, Gourmet Plaza,<br>Near Hitech City, Hyderabad, 500081</p>
+              </div>
+            </div>
+            
+            <!-- Phone -->
+            <div class="info-item">
+              <div class="info-icon"><i data-lucide="phone"></i></div>
+              <div class="info-details">
+                <h4>Call & Order Direct</h4>
+                <a href="tel:+919876543210" id="callDirectLink">+91 98765 43210</a>
+                <p style="font-size: 0.75rem; margin-top: 0.25rem;">(Click-to-call on mobile)</p>
+              </div>
+            </div>
+            
+            <!-- WhatsApp -->
+            <div class="info-item">
+              <div class="info-icon" style="background-color: rgba(37, 211, 102, 0.1); color: #25d366;"><i data-lucide="message-square-more"></i></div>
+              <div class="info-details">
+                <h4>WhatsApp Us</h4>
+                <a href="https://wa.me/919876543210?text=Hello%20Vinay's%20Kitchen" target="_blank" id="whatsAppLink">Chat on WhatsApp</a>
+              </div>
+            </div>
+            
+            <!-- Email -->
+            <div class="info-item">
+              <div class="info-icon"><i data-lucide="mail"></i></div>
+              <div class="info-details">
+                <h4>Email Address</h4>
+                <a href="mailto:info@vinayskitchen.com">info@vinayskitchen.com</a>
+              </div>
+            </div>
+
+            <!-- Business Hours -->
+            <div class="info-item" style="grid-column: span 2;">
+              <div class="info-icon"><i data-lucide="clock"></i></div>
+              <div class="info-details">
+                <h4>Opening Hours</h4>
+                <p>Monday - Friday: 11:30 AM - 11:00 PM</p>
+                <p>Saturday - Sunday: 11:00 AM - 11:30 PM</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Maps Integration -->
+          <div class="contact-map-wrapper">
+            <!-- Standard Map showing Hitech City Hyderabad location -->
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.27361849887!2d78.38048607598858!3d17.44654948345151!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb93dc8c2e9213%3A0x403674c9a8760b2d!2sHitech%20City%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1719876543210!5m2!1sen!2sin" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+        
+        <!-- Form Column -->
+        <div class="contact-form-wrapper">
+          <h3 class="form-title">Send a Message</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="formName">Full Name *</label>
+              <input type="text" id="formName" class="form-control" placeholder="e.g., Vinay Kumar" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="formEmail">Email Address *</label>
+              <input type="email" id="formEmail" class="form-control" placeholder="e.g., vinay@example.com" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="formPhone">Phone Number *</label>
+              <input type="tel" id="formPhone" class="form-control" placeholder="e.g., +91 98765 43210" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="formMessage">Your Message *</label>
+              <textarea id="formMessage" class="form-control" placeholder="Write your message here..." required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%;" id="formSubmitBtn">
+              <i data-lucide="send"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <i data-lucide="utensils-cross" class="logo-icon"></i>
+            Vinay's <span>Kitchen</span>
+          </a>
+          <p>Savoring the best of authentic, piping-hot Chinese delicacies. Crafted with fire, fresh veggies, and rich heritage flavors.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            <a href="https://wa.me/919876543210" class="social-btn" aria-label="WhatsApp" target="_blank"><i data-lucide="phone"></i></a>
+          </div>
+        </div>
+        
+        <!-- Navigation -->
+        <div class="footer-nav">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Signature Menu</a></li>
+            <li><a href="#gallery">Food Gallery</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+        
+        <!-- Opening Hours -->
+        <div class="footer-hours">
+          <h4>Business Hours</h4>
+          <ul>
+            <li>Monday - Friday: <span>11:30 AM - 11:00 PM</span></li>
+            <li>Saturday - Sunday: <span>11:00 AM - 11:30 PM</span></li>
+            <li>Status: <span>Open Now</span></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>Vinay's Kitchen &copy; 2026. All Rights Reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       INTERACTIVE FLOATING ACTION WIDGETS
+       ========================================== -->
+  <!-- Mobile Sticky Call / WhatsApp Bar -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:+919876543210" class="mobile-sticky-btn sticky-btn-call" id="mobileStickyCall">
+      <i data-lucide="phone"></i> Call Now
+    </a>
+    <a href="https://wa.me/919876543210?text=Hello%20Vinay's%20Kitchen!%20I'd%20like%20to%20order." class="mobile-sticky-btn sticky-btn-whatsapp" id="mobileStickyWhatsApp" target="_blank">
+      <i data-lucide="message-circle"></i> WhatsApp Order
+    </a>
+  </div>
+
+  <!-- Floating WhatsApp Widget -->
+  <div class="whatsapp-floating-widget" id="whatsappFloatingWidget">
+    <!-- Chat Window Dialog Box -->
+    <div class="whatsapp-chat-box" id="whatsappChatBox">
+      <div class="chat-header">
+        <div class="chat-avatar">
+          <i data-lucide="utensils-cross" class="logo-icon" style="color: var(--white);"></i>
+        </div>
+        <div class="chat-user-info">
+          <h4>Vinay's Kitchen</h4>
+          <p>Online • Typically replies instantly</p>
+        </div>
+        <button class="chat-close-btn" id="chatCloseBtn" aria-label="Close Chat">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="chat-body">
+        <div class="chat-message">
+          Namaste! 🙏 Welcome to Vinay's Kitchen. How can we help you today? You can place an order or ask us any questions here!
+          <span class="chat-time">11:30 AM</span>
+        </div>
+      </div>
+      <div class="chat-footer">
+        <input type="text" class="chat-input" id="chatInput" placeholder="Type your order details here...">
+        <button class="chat-send-btn" id="chatSendBtn" aria-label="Send WhatsApp Message">
+          <i data-lucide="send" style="width: 16px; height: 16px;"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Trigger Button -->
+    <button class="whatsapp-trigger-btn" id="whatsappTriggerBtn" aria-label="Open WhatsApp Chat Box">
+      <i data-lucide="message-circle"></i>
+      <span class="whatsapp-ping" id="whatsappPing"></span>
+    </button>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>
